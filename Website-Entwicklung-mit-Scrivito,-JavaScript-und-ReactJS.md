@@ -61,17 +61,25 @@
 # Scrivito JS Programming
 
 ## Neue Applikation anlegen 
-- Anmelden 
-- CMS Anlegen (Trial)
-- API-Key holen / `.env` gemäß Hinweisen erstellen
+# Infopark & Friends Workshop-App 
+
+Basic Scrivito JS Applikation for the Infopark & Friends Workshop: Website-Entwicklung mit Scrivito, JavaScript und ReactJS
+
+## Tennant Setup
+
+- Anmelden bei [scrivito.com]
+- neues Trial CMS Anlegen
 - App auschecken
-- `.env` einrichten
-  `SCRIVITO_TENANT=sdfasdfasdfasdf`
+- API-Key holen / .env gemäß Hinweisen erstellen
+- `cd ip-friends`
 - `npm install`
 - `npm start`
-- zu to `/scrivito` gehen
+- Im Borwser zu to `/scrivito` gehen
+- neue Working Copy anlegen
+- In edit Modus wechseln
 - Browser Console öffnen
-- Change frame
+- Frage auf "scrivito-application" wechseln
+- In der Konsole folgende Kommandos ausführen
 ```
 await Scrivito.load( () => {
   for( let obj of Scrivito.Obj.all() ) { 
