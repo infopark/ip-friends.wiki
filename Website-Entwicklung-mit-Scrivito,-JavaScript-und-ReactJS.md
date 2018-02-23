@@ -1,7 +1,3 @@
-#Scrivito Js
-
-[[_TOC_]]
-
 # Konzeptionelle Grundlagen
 
 ### Cloud Service 
