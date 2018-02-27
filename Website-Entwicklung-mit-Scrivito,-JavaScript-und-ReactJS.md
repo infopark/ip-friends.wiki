@@ -82,15 +82,17 @@ Basic Scrivito JS Applikation for the Infopark & Friends Workshop: Website-Entwi
 - Frage auf "scrivito-application" wechseln
 - In der Konsole folgende Kommandos ausführen
 ```
-await Scrivito.load( () => {
-  for( let obj of Scrivito.Obj.all() ) { 
-    console.log("Obj: " + obj.id());
-    obj.destroy();
-  }
-  Scrivito.getClass('Homepage').create({
-    _path: "/"
+Scrivito.load(() => [...Scrivito.Obj.all()])
+  .then((objs) => {
+    objs.forEach(obj => {
+      console.log("Obj: " + obj.id());
+      obj.destroy();
+    });
+    Scrivito.getClass('Homepage').create({
+      _path: "/"
+    });
+    console.log("Done");
   });
-})
 ```
 
 ## Beispiel: Einen Blog verfassen
