@@ -70,6 +70,7 @@ Basic Scrivito JS Applikation for the Infopark & Friends Workshop: Website-Entwi
 - Anmelden bei [scrivito.com]
 - neues Trial CMS Anlegen
 - App auschecken
+  `git clone git@github.com:infopark/ip-friends.git`
 - API-Key holen / .env gemäß Hinweisen erstellen
 - `cd ip-friends`
 - `npm install`
