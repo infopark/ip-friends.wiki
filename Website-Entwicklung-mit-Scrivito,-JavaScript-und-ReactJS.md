@@ -271,7 +271,7 @@ image.get('blob').optimizeFor({ width: 50, height: 50, fit: 'crop' }).url()
 
 ### Konfiguration Detailsansicht 
 
-`src/Widgets/HeadlineWidget/TeaserWidgetEditingConfig.js`
+`src/Widgets/TeaserWidget/TeaserWidgetEditingConfig.js`
 ```
 Scrivito.provideEditingConfig('TeaserWidget', {
   title: 'Teaser Widget',
