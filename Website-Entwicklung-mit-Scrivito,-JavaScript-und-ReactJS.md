@@ -463,7 +463,7 @@ Scrivito.provideEditingConfig('Image', {
 
 ### Content Browser Filter für bezahlte Bilder
 
-`src/config/content_browser.js`
+`src/config/scrivitoContentBrowser.js`
 ```
 Scrivito.configureContentBrowser({
   filters: {
@@ -658,7 +658,7 @@ Scrivito.provideEditingConfig('Author', {
 
 ### Content Browser erweitern
 
-`src/config/content_browser.js`
+`src/config/scrivitoContentBrowser.js`
 ```
 Scrivito.configureContentBrowser({
   filters: {
